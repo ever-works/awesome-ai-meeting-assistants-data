@@ -8,4 +8,6 @@ tags:
   - "local"
   - "macos"
   - "transcription"
-updated_at: "2026-12-10 21:51"
+icon_url: "https://icons.duckduckgo.com/ip3/echo99.app.ico"
+markdown: "## Overview\n\nA menu-bar app that records both sides of a call (microphone and system audio) from Zoom, Teams, Google Meet or any other call app, without a meeting bot and without an account. Transcription in 25 languages, speaker labels and summaries run locally; summaries need a one-time download of a language model. Recordings and notes stay on the Mac. Requires macOS 15 or later.\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.echo99.app/>\n- Recording consent: <https://www.echo99.app/call-recording-consent-laws>\n"
+updated_at: "2026-12-11 09:30"
