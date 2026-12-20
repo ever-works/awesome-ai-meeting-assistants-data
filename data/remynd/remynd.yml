@@ -1,0 +1,13 @@
+name: "ReMynd"
+description: "ReMynd is a desktop app for Mac and Windows that records the screen and calls on Zoom, Google Meet, Teams and Slack, makes them searchable with the index kept on the computer by default, and gives AI agents a memory of past calls through a local MCP server."
+source_url: "https://remyndai.com/"
+category: "AI Notetakers"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "transcription"
+  - "macos"
+  - "local"
+icon_url: "https://icons.duckduckgo.com/ip3/remyndai.com.ico"
+markdown: "## Overview\n\nA desktop app that records the screen and calls (Zoom, Google Meet, Microsoft Teams, Slack Huddles) and makes them searchable with on-device text recognition and call transcripts. The searchable index is stored on the user's computer by default; automatic call summaries send the transcript to its cloud AI on zero-retention endpoints unless they are turned off. A local MCP server and a read-only CLI give Claude Code, Codex, Claude Desktop and other agents a memory of past calls and work. Runs on Apple silicon Macs with macOS 15 or later and on Windows 11. Its terms leave call-recording consent to the user.\n\n## Pricing\n\nFreemium: free to download and run, with search, call transcripts and the timeline. Paid plans add cloud backup and cloud-written summaries; ReMynd Teams costs $30 per seat a month.\n\n## Links\n\n- Website: <https://remyndai.com/>\n- Teams: <https://remyndai.com/teams/>\n"
+updated_at: "2026-12-20 17:50"
