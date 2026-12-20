@@ -4,9 +4,10 @@ A desktop app that records the screen and calls (Zoom, Google Meet, Microsoft Te
 
 ## Pricing
 
-Freemium: free to download and run, with search, call transcripts and the timeline. Paid plans add cloud backup and cloud-written summaries; ReMynd Teams costs $30 per seat a month.
+Freemium: free is the full app on the computer, with search, call transcripts and the timeline, and no cloud storage. Personal ($12 a month or $120 a year) and Professional ($20 a month or $200 a year) add named work sessions with short summaries on Mac and cloud backup (100GB or 500GB); ReMynd Teams costs $30 per seat a month.
 
 ## Links
 
 - Website: <https://remyndai.com/>
+- Pricing: <https://remyndai.com/pricing/>
 - Teams: <https://remyndai.com/teams/>
