@@ -1,5 +1,5 @@
 name: "60db"
-description: "60db is a voice AI platform with a speech-to-text API for real-time and pre-recorded audio. It covers 40+ languages with speaker diarization, and also offers text to speech. Free plan with 3,000 credits; paid from $6 per month."
+description: "60db is a voice AI platform with a speech-to-text API for real-time and pre-recorded audio. It covers 40+ languages with speaker diarization, and also offers text to speech. Free plan with 3,000 credits a month; paid from $6 per month."
 source_url: "https://60db.ai/"
 category: "Transcription"
 tags:
@@ -9,5 +9,5 @@ tags:
   - "freemium"
   - "speech-to-text"
 icon_url: "https://icons.duckduckgo.com/ip3/60db.ai.ico"
-markdown: "## Overview\n\nThe speech-to-text API covers 40+ languages, in real time and from files, with speaker diarization. The same platform offers text to speech, voice agents and telephony.\n\n## Pricing\n\nFreemium. A free plan includes 3,000 credits; paid plans start at $6 per month.\n\n## Links\n\n- Website: <https://60db.ai/>\n- Docs: <https://docs.60db.ai/>\n"
-updated_at: "2026-12-22 08:00"
+markdown: "## Overview\n\nThe speech-to-text API covers 40+ languages, in real time and from files, with speaker diarization. The same platform offers text to speech, voice agents and telephony.\n\n## Pricing\n\nFreemium. A free plan includes 3,000 credits a month; paid plans start at $6 per month.\n\n## Links\n\n- Website: <https://60db.ai/>\n- Docs: <https://docs.60db.ai/>\n"
+updated_at: "2026-12-22 11:49"
