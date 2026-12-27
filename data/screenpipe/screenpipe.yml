@@ -1,0 +1,14 @@
+name: "Screenpipe"
+description: "Screenpipe is a desktop app that records screen and audio locally, transcribes meetings and makes past conversations searchable. Its MCP server lets AI assistants query that history."
+source_url: "https://screenpipe.com/"
+category: "AI Notetakers"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "transcription"
+  - "local"
+  - "macos"
+featured: false
+icon_url: "https://icons.duckduckgo.com/ip3/screenpipe.com.ico"
+markdown: "## Overview\n\nScreenpipe runs on macOS, Windows and Linux. It captures system audio and the microphone, transcribes speech with a local Whisper model or with Deepgram in the cloud, and identifies speakers. It can write a summary after a meeting. It records the whole screen and all audio, not only meetings, and raw history stays on the computer by default.\n\n## Pricing\n\nFree on one device. Personal costs $21 a month and Business $42 per seat a month.\n\n## Links\n\n- Website: <https://screenpipe.com/>\n- Repository: <https://github.com/screenpipe/screenpipe>\n\nLicense: Screenpipe Commercial License. The source is available, and commercial use needs a paid plan.\n"
+updated_at: "2026-12-27 08:16"
